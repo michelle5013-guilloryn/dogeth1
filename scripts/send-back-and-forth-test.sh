@@ -47,7 +47,7 @@ sleep 4s
 curl --user $dogecoinQtRpcuser:$dogecoinQtRpcpassword  --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "generate", "params": [1] }' -H 'content-type: text/plain;' http://127.0.0.1:41200/
 
 # Clear agent data dir
-# TODO: is this necessary?
+# TODO: Move this to a launch agent script
 rm -rf ${agentDataDir:?}/*
 
 # Stop ganache
